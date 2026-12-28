@@ -5,7 +5,7 @@ AI 하나로 만들고 그 AI 에게 검사까지 맡기면 같은 착각을 두
 1. Claude 가 코드를 짜고 GitHub 에 PR(변경 요청)을 올립니다.
 2. Codex 가 바뀐 부분을 읽고 잘못된 곳을 적습니다. 파일은 고치지 못합니다.
 3. Claude 가 지적이 맞는지 확인하고, 맞는 것만 고칩니다.
-4. Codex 가 다시 봅니다. 「고칠 것 없음」이 나올 때까지 되풀이합니다.
+4. Codex 가 다시 봅니다. 「고칠 것 없음」이 나올 때까지 횟수 제한 없이 되풀이합니다.
 5. 합치는 것은 사람이 정합니다.
 
 ## 준비물
@@ -17,7 +17,7 @@ AI 하나로 만들고 그 AI 에게 검사까지 맡기면 같은 착각을 두
 | [GitHub CLI](https://cli.github.com) | 설치하고 터미널에서 `gh auth login` |
 | [Codex CLI](https://github.com/openai/codex) | `npm i -g @openai/codex` 를 하고 `codex login` |
 
-Codex 는 ChatGPT 계정으로 로그인합니다. 요금제마다 사용 한도가 있습니다.
+Codex 는 ChatGPT 계정으로 로그인합니다. 요금제마다 사용 한도가 있고, 리뷰를 여러 번 돌리면 그만큼 씁니다.
 
 ## 설치
 
