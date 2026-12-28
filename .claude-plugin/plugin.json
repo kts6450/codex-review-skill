@@ -1,0 +1,6 @@
+{
+  "name": "codex-pr-review",
+  "version": "1.0.0",
+  "description": "Claude 가 짠 코드를 PR 로 올리고 Codex 가 읽기 전용으로 리뷰한다. 지적을 확인하고 고친 뒤 통과할 때까지 되풀이한다",
+  "author": { "name": "kts6450" }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "codex-review",
+  "description": "Claude 가 짜고 Codex 가 리뷰하는 교차검증 스킬",
+  "owner": { "name": "kts6450" },
+  "plugins": [
+    {
+      "name": "codex-pr-review",
+      "source": "./",
+      "description": "Claude 가 짜고 Codex 가 리뷰하는 교차검증"
+    }
+  ]
+}
